@@ -16,6 +16,10 @@ updates:
       prefix: "chore(deps)"
     cooldown:
       default-days: 2
+    ignore:
+      # GitTools Actions v5 requires migration to GitVersion 7.
+      - dependency-name: "gittools/actions"
+        update-types: ["version-update:semver-major"]
     groups:
       github-actions-dependencies:
         patterns:
